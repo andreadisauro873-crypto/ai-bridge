@@ -45,7 +45,7 @@ const PROVIDERS = {
     baseUrl: "https://generativelanguage.googleapis.com/v1beta/openai",
     keyEnv: "GEMINI_API_KEY",
     modelEnv: "GEMINI_MODEL",
-    defaultModel: "gemini-2.5-flash",
+    defaultModel: "gemini-3.8-flash",
   },
   perplexity: {
     label: "Perplexity",
@@ -252,7 +252,7 @@ async function handle(msg) {
         return reply({
           protocolVersion: params?.protocolVersion || "2025-06-18",
           capabilities: { tools: {} },
-          serverInfo: { name: "ai-bridge", version: "0.3.0" },
+          serverInfo: { name: "ai-bridge", version: "0.3.2" },
         });
       case "notifications/initialized":
       case "notifications/cancelled":

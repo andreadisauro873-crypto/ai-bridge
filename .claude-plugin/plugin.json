@@ -1,6 +1,6 @@
 {
   "name": "ai-bridge",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Lets Claude talk with other AIs (Grok by xAI, Perplexity, GPT, plus Gemini, DeepSeek, Mistral) through their APIs.",
   "author": {
     "name": "Mario"
