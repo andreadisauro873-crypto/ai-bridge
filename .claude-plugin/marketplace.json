@@ -1,0 +1,7 @@
+{
+  "name": "ai-bridge-market",
+  "owner": { "name": "Mario" },
+  "plugins": [
+    { "name": "ai-bridge", "source": "./", "description": "Talk with Grok and other AIs from Claude Code." }
+  ]
+}

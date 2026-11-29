@@ -1,0 +1,53 @@
+{
+  "name": "ai-bridge",
+  "version": "0.3.1",
+  "description": "Lets Claude talk with other AIs (Grok by xAI, Perplexity, GPT, plus Gemini, DeepSeek, Mistral) through their APIs.",
+  "author": {
+    "name": "Mario"
+  },
+  "license": "MIT",
+  "mcpServers": {
+    "ai-bridge": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/server/index.mjs"
+      ],
+      "env": {
+        "XAI_API_KEY": "${user_config.xai_api_key}",
+        "PERPLEXITY_API_KEY": "${user_config.perplexity_api_key}",
+        "OPENAI_API_KEY": "${user_config.openai_api_key}",
+        "GEMINI_API_KEY": "${user_config.gemini_api_key}"
+      }
+    }
+  },
+  "userConfig": {
+    "gemini_api_key": {
+      "type": "string",
+      "title": "Google Gemini API key",
+      "description": "Google Gemini API key (free at aistudio.google.com/apikey). Leave empty to skip this AI.",
+      "sensitive": true,
+      "required": false
+    },
+    "xai_api_key": {
+      "type": "string",
+      "title": "Grok (xAI) API key",
+      "description": "Grok (xAI) API key (from console.x.ai). Leave empty to skip this AI.",
+      "sensitive": true,
+      "required": false
+    },
+    "perplexity_api_key": {
+      "type": "string",
+      "title": "Perplexity API key",
+      "description": "Perplexity API key (from perplexity.ai/settings/api). Leave empty to skip this AI.",
+      "sensitive": true,
+      "required": false
+    },
+    "openai_api_key": {
+      "type": "string",
+      "title": "OpenAI (GPT) API key",
+      "description": "OpenAI (GPT) API key (from platform.openai.com/api-keys). Leave empty to skip this AI.",
+      "sensitive": true,
+      "required": false
+    }
+  }
+}
